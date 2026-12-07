@@ -39,7 +39,7 @@ export const Hero = () => {
                         <AnimatedBorderButton>
                             <Download className="w-5 h-5"/>
                             <a
-                                href="https://drive.google.com/file/d/1G3IM2LFRrreeMKMa84-FzjzRnXC5I6KZ/view?usp=drive_link"
+                                href="https://drive.google.com/file/d/1kZfBUx1cvBWQ2aW7Y22rMlfP7cxKXX1Y/view"
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
